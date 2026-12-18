@@ -1,0 +1,130 @@
+*{ /*CSS Reset da página*/
+    margin: 0; /*Reset das margens*/
+    padding: 0; /*Reset de preenchimentos*/
+}
+
+body { /*Comandos dentro bo body*/
+    font-family: Roboto, sans-serif; /*modelo da fonte geral*/
+    line-height: 1.6; /*Espaçamento entre linhas*/
+    color: rgb(5, 5, 99); /*cor da fonte geral*/
+    background-color: rgb(#d6d5e3); /*Cor de fundo*/
+}
+
+header { /*Cabeçalho*/
+    padding: 20px; /*Espaçamento após a margem*/
+    background: linear-gradient(#05036ce1, #d6d5e300); /*Fundo gradiente*/
+    text-align: center; /*Centralizar texto na página*/
+}
+
+header h1 { /*Titulo*/
+    color: #ffffff;
+    font-size: 25px; /*Tamanho da fonte*/
+    margin-top: 10px; /*Margem superior*/
+}
+
+header p {
+    color: #ffffff;
+    font-size: 21px; /*Tamanho da fonte*/
+    font-style: italic;
+    text-decoration: underline; /*Adiciona underline no texto*/
+    margin-bottom: 20px; /*Espaçamento para baixo (botton)*/
+}
+
+header nav ul li {
+    display: inline; /*Todas as li em uma só linha horizontal*/
+    margin-right: 7px; /*Espaçamento das li a direita (right)*/
+    margin-left: 7px; /*Espaçamento das li a esquerda (left)*/
+}
+
+header nav ul li a {
+    color: rgb(41, 6, 71); /*Cor fonte*/
+    text-decoration: none; /*Tira o sublinhado do link*/
+    font-weight: bold; /*Negrito*/
+}
+
+header nav ul li a:hover {
+    color: rgb(156, 0, 6);
+}
+
+section { /*Seção*/
+    padding: 20px; /*Espaçamento após a margem*/
+    margin: 25px; /*Espaçamento da margem*/
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /*Caixa de texto com sombra e cor*/
+    border-radius: 10px; /*borda com canto arredondado*/
+}
+
+section h1 { /*Os 2 titulos da seção*/
+    text-align: center; /*Centralizar texto na página*/
+    margin-bottom: 15px; /*Espaçamento para baixo (botton)*/
+    font-size: 25px; /*Tamanho da fonte*/
+}
+
+section h2{
+    text-align: center; /*Centralizar texto na página*/
+}
+
+article {
+    margin-bottom: 15px; /*Espaçamento entre caixas para baixo (botton)*/
+    padding: 20px; /*Espaçamento após a margem*/
+    border: 1px solid #ddd; /*borda com cor*/
+    box-shadow: 0 2px 5px rgba(16, 4, 87, 0.1); /*Caixa de texto com sombra e cor*/
+    border-radius: 10px; /*borda com canto arredondado*/
+}
+
+article a {
+    text-decoration: none;  /*Remove sublinado do texto*/
+    font-weight: bold;  /*Negrito*/
+}
+
+article a:hover {   /*Efeito sobre o link*/
+    color: rgb(156, 0, 6);
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    font-size: 17px;
+}
+
+.card {
+    border-color: blue;
+    border-style: double;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.card_text {
+    line-height: 1,5;
+    margin-top: 10px;
+    color: blue;
+}
+
+.btn {
+    display: inline-block;
+    background-color: rgb(166, 166, 242);
+    color: rgb(1, 0, 0);
+    padding: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+footer {    /*Footer*/
+    color: rgb(135, 135, 135);
+    text-align: center; /*Centralizar texto na página*/
+    padding-bottom: 30px;   /*Espaço para baixo*/
+}
+
+footer a {
+    margin-right: 7px;  /*Espaçamento os links a direita (right)*/
+    margin-left: 7px;   /*Espaçamento os links a esquerda (left)*/
+    text-decoration: none;  /*Remove sublinhado do texto*/
+    color: rgb(7, 13, 120); /*Cor letras*/
+}
+
+footer a:hover {
+    text-decoration: underline;  /*Coloca os links na mesma linha horizontal*/
+    font-weight: bold; /*Negrito*/
+    color: rgb(156, 0, 6);
+}
